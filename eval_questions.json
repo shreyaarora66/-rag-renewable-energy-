@@ -1,0 +1,7 @@
+[
+  {"question": "What is the Betz limit?", "expected_source": "wind_energy.md"},
+  {"question": "How much did lithium-ion battery costs fall between 2010 and 2023?", "expected_source": "energy_storage.md"},
+  {"question": "What temperature range do underground geothermal reservoirs typically have?", "expected_source": "geothermal_energy.md"},
+  {"question": "What percentage of global electricity comes from hydropower?", "expected_source": "hydropower.md"},
+  {"question": "What efficiency do modern commercial solar PV panels achieve?", "expected_source": "solar_energy.md"}
+]
